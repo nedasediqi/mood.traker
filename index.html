@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>neda`s Mood Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <div class="card quote-card">
+        <h2 id="dailyQuote"></h2>
+    </div>
+<h1>Mood Tracker</h1>
+ 
+<div class="card mood-card">
+        <h2>How are you feeling today?</h2>
+ <div class="mood-options">
+    <label>
+     <input type="radio" name="mood" value="Very Happy">
+  <span>😊 Very Happy</span>
+  </label>
+     <label>
+     <input type="radio" name="mood" value="Happy">
+  <span>🙂 Happy</span>
+            </label>
+      <label>
+       <input type="radio" name="mood" value="Neutral">
+           <span>😐 Neutral</span>
+     </label>
+ <label>
+       <input type="radio" name="mood" value="Sad">
+           <span>😞 Sad</span>
+      </label>
+        <label>
+          <input type="radio" name="mood" value="Very Sad">
+      <span>😢 Very Sad</span>
+            </label>
+        </div>
+    </div>
+
+    <div class="card notes-card">
+        <h3>Short Note (Optional)</h3>
+        <textarea id="noteInput" placeholder="Write your note..."></textarea>
+        <button id="saveNote">Save Note</button>
+    </div>
+
+    <div class="card chart-card">
+        <h3>Weekly Mood Chart</h3>
+        <canvas id="moodChart" width="350" height="180"></canvas>
+    </div>
+    <button id="resetData" class="reset-btn">Reset All Data</button>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
